@@ -140,3 +140,7 @@ numa GTX 1070). Se não puder atualizar, force o modo CPU:
 ```powershell
 [Environment]::SetEnvironmentVariable("OLLAMA_LLM_LIBRARY", "cpu", "User")
 ```
+
+## Licença
+
+[MIT](LICENSE)
